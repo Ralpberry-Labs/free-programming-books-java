@@ -1,0 +1,6 @@
+title: "Free Java Books: Legally Free Java and JVM Programming Books, Beginner to Advanced"
+description: "Free Java books, legally free: curated list of free Java and JVM books (Kotlin, Scala, Clojure) from beginner to advanced, with reading paths, data structures and algorithms, Spring, JVM specs and notes on which Java version each covers."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
